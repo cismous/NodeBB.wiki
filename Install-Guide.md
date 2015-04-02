@@ -4,7 +4,7 @@
 $ sudo apt-get install nginx-full
 ```
 
-### add Config file
+### Add Config File
 ```bash
 $ cd /etc/nginx/sites-available
 $ sudo touch nodebb
@@ -96,6 +96,8 @@ $ ./nodebb watch  # this command will print log
 ```
 $ #CTRL + C
 $ ./nodebb watch
+$ #or
+$ ./nodebb start
 ```
 
 # Congratulations! You have deploy your NodeBB successfully!
