@@ -96,8 +96,6 @@ $ ./nodebb watch  # this command will print log
 ```
 $ #CTRL + C
 $ ./nodebb watch
-$ #or
-$ ./nodebb start
 ```
 
 # Congratulations! You have deploy your NodeBB successfully!
