@@ -1,5 +1,3 @@
-Welcome to the NodeBB Private Version! This page is about how to deploy your NodeBB in your private server. Let's suggest we have an Ubuntu/Debian server.
-
 ## Install Nginx
 
 ```bash
@@ -91,14 +89,9 @@ $ ./nodebb watch  # this command will print log
 
 1. Register [mailgun](git@github.com:creationix/nvm.git)
 2. Open nodebb admin panel `your domain/ip  /admin/extend/plugins`
-3. Search Mailgun plugin
-![Search Plugin](https://cloud.githubusercontent.com/assets/988193/6386731/69247388-bdb9-11e4-9db8-df1d4894967f.png)
-  Install and activate this plugin
-4. Get your mailgun **API Key** and **Subdomain**
-![MailGun](https://cloud.githubusercontent.com/assets/988193/6386732/6b3c4a88-bdb9-11e4-8861-0c7c8d07e6ed.png)
-5. Fill in your panel */admin/plugins/emailer-mailgun*
-![MailGun Nodebb](https://cloud.githubusercontent.com/assets/988193/6386761/e54ca926-bdb9-11e4-9425-4181d1bda261.png)
-6. Restart Nodebb
+3. Get your sendgird **Username** and **Password**
+4. Fill in your panel */admin/plugins/emailer-sendgrid*
+5. Restart Nodebb
 
 ```
 $ #CTRL + C
