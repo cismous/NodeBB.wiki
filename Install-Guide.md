@@ -115,15 +115,3 @@ $ git pull -v
 $ npm install
 $ ./nodebb restart
 ```
-
-## Hide Category
-1. open admin panel `/admin/manage/categories`
-2. find that category you want to hide
-3. Click **Options** and click **Access Control**
-4. At **User Groups** find guests click **Privileges**
-5. Uncheck **Find category** and **Access & Read**
-
-
-## Reference
-[Nodebb Official Document](https://docs.nodebb.org/en/latest/installing/os/ubuntu.html)
-[NodeSource](https://github.com/nodesource/distributions)
