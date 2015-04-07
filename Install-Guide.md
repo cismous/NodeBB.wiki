@@ -63,9 +63,9 @@ $ node --version  # should be 0.10.xx or newer version.
 ## Install NodeBB
 
 ```bash
-$ git clone https://github.com/LightTao/NodeBB.git nodebb
+$ git clone https://github.com/moocinchina/NodeBB.git nodebb
 $ cd nodebb
-$ git checkout feature/new0.1
+$ git checkout dev
 $ npm install
 $ ./nodebb setup  # follow the prompt  
 ```
