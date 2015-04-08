@@ -1,3 +1,10 @@
+## UnInstall
+```bash
+$ cd nodebb
+$ ./nodebb stop
+$ cd ..
+$ rm nodebb -rf
+```
 ## Install Nginx
 
 ```bash
