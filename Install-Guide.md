@@ -72,7 +72,7 @@ $ node --version  # should be 0.10.xx or newer version.
 ```bash
 $ git clone https://github.com/moocinchina/NodeBB.git nodebb
 $ cd nodebb
-$ git checkout dev
+$ git checkout dev2.1
 $ npm install
 $ ./nodebb setup  # follow the prompt  
 ```
