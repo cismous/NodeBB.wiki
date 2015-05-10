@@ -120,13 +120,13 @@ $ ./nodebb restart
 ```nignx
 server {
     listen          80;
-    server_name     bb.yufeg.com;
-    rewrite         ^ https://bb.yufeg.com$request_uri? permanent;
+    server_name     www.domain.com;
+    rewrite         ^ https://www.domain.com$request_uri? permanent;
 }
 
 server {
     listen          443 ssl spdy;
-    server_name     bb.yufeg.com;
+    server_name     www.domain.com;
 
     add_header      Strict-Transport-Security "max-age=31536000; includeSubdomains;";
 
