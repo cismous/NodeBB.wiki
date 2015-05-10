@@ -117,6 +117,7 @@ $ ./nodebb restart
 ```
 
 ## SSL Config
+```nignx
 server {
     listen          80;
     server_name     bb.yufeg.com;
@@ -159,3 +160,4 @@ server {
         proxy_set_header Connection "upgrade";
     }
 } 
+```
