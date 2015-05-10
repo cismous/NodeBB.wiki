@@ -1,10 +1,3 @@
-qqqqqqqqqqqqqqqqqqqqqqqqqqq
-
-
-# Nginx Config
-
-
-
 
 server {
     listen          80;
