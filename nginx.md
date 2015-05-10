@@ -1,9 +1,10 @@
+# Nginx Config
 
-> server {
->     listen          80;
->     server_name     i.xxxxx.com;
->     rewrite         ^ https://i.xxxxx.com$request_uri? permanent;
-> }
+server {
+    listen          80;
+    server_name     i.xxxxx.com;
+    rewrite         ^ https://i.xxxxx.com$request_uri? permanent;
+}
 
 server {
     listen          443 ssl spdy;
