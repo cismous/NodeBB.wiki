@@ -1,5 +1,6 @@
 # Nginx Config
 
+
 server {
     listen          80;
     server_name     i.xxxxx.com;
